@@ -162,7 +162,7 @@ Cara memakai: isi Title, Artist ID (contoh `1` = Raisa), dan Duration (detik), l
 
 | | |
 |---|---|
-| ![Tampilan awal]() | ![Saving](screenshots/add.png) |
+| ![Tampilan awal](screenshots/main.png) | ![Saving](screenshots/add.png) |
 | Tampilan awal aplikasi | Proses penambahan lagu baru ke dalam database |
 | ![Saved](screenshots/update.png) | ![phpMyAdmin](screenshots/delete.png) |
 | Proses perubahan informasi lagu yang sudah tersimpan | Proses penghapusan lagu dari database |
